@@ -1,0 +1,78 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-DqQH4-Ph.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/fonts/woff/YekanBakhFaNum-Bold.woff": {
+    "file": "assets/YekanBakhFaNum-Bold-543jPjcW.woff",
+    "src": "resources/fonts/woff/YekanBakhFaNum-Bold.woff"
+  },
+  "resources/fonts/woff/YekanBakhFaNum-ExtraBlack.woff": {
+    "file": "assets/YekanBakhFaNum-ExtraBlack-BTOBguxV.woff",
+    "src": "resources/fonts/woff/YekanBakhFaNum-ExtraBlack.woff"
+  },
+  "resources/fonts/woff/YekanBakhFaNum-ExtraBold.woff": {
+    "file": "assets/YekanBakhFaNum-ExtraBold-CS8-iVri.woff",
+    "src": "resources/fonts/woff/YekanBakhFaNum-ExtraBold.woff"
+  },
+  "resources/fonts/woff/YekanBakhFaNum-Light.woff": {
+    "file": "assets/YekanBakhFaNum-Light-B_yT3CXc.woff",
+    "src": "resources/fonts/woff/YekanBakhFaNum-Light.woff"
+  },
+  "resources/fonts/woff/YekanBakhFaNum-Regular.woff": {
+    "file": "assets/YekanBakhFaNum-Regular-BG5s99w2.woff",
+    "src": "resources/fonts/woff/YekanBakhFaNum-Regular.woff"
+  },
+  "resources/fonts/woff/YekanBakhFaNum-SemiBold.woff": {
+    "file": "assets/YekanBakhFaNum-SemiBold-CfAoaAGb.woff",
+    "src": "resources/fonts/woff/YekanBakhFaNum-SemiBold.woff"
+  },
+  "resources/fonts/woff2/YekanBakhFaNum-Bold.woff2": {
+    "file": "assets/YekanBakhFaNum-Bold-D5nkx4KG.woff2",
+    "src": "resources/fonts/woff2/YekanBakhFaNum-Bold.woff2"
+  },
+  "resources/fonts/woff2/YekanBakhFaNum-ExtraBlack.woff2": {
+    "file": "assets/YekanBakhFaNum-ExtraBlack-DcpvuTPn.woff2",
+    "src": "resources/fonts/woff2/YekanBakhFaNum-ExtraBlack.woff2"
+  },
+  "resources/fonts/woff2/YekanBakhFaNum-ExtraBold.woff2": {
+    "file": "assets/YekanBakhFaNum-ExtraBold-Bpc9NfRg.woff2",
+    "src": "resources/fonts/woff2/YekanBakhFaNum-ExtraBold.woff2"
+  },
+  "resources/fonts/woff2/YekanBakhFaNum-Light.woff2": {
+    "file": "assets/YekanBakhFaNum-Light-CBwjV35v.woff2",
+    "src": "resources/fonts/woff2/YekanBakhFaNum-Light.woff2"
+  },
+  "resources/fonts/woff2/YekanBakhFaNum-Regular.woff2": {
+    "file": "assets/YekanBakhFaNum-Regular-BnPW0L28.woff2",
+    "src": "resources/fonts/woff2/YekanBakhFaNum-Regular.woff2"
+  },
+  "resources/fonts/woff2/YekanBakhFaNum-SemiBold.woff2": {
+    "file": "assets/YekanBakhFaNum-SemiBold-CQoFIZKg.woff2",
+    "src": "resources/fonts/woff2/YekanBakhFaNum-SemiBold.woff2"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-P0kluFRO.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "css": [
+      "assets/app-TcVbP2-v.css"
+    ],
+    "assets": [
+      "assets/YekanBakhFaNum-Light-B_yT3CXc.woff",
+      "assets/YekanBakhFaNum-Light-CBwjV35v.woff2",
+      "assets/YekanBakhFaNum-Regular-BG5s99w2.woff",
+      "assets/YekanBakhFaNum-Regular-BnPW0L28.woff2",
+      "assets/YekanBakhFaNum-SemiBold-CfAoaAGb.woff",
+      "assets/YekanBakhFaNum-SemiBold-CQoFIZKg.woff2",
+      "assets/YekanBakhFaNum-Bold-543jPjcW.woff",
+      "assets/YekanBakhFaNum-Bold-D5nkx4KG.woff2",
+      "assets/YekanBakhFaNum-ExtraBold-CS8-iVri.woff",
+      "assets/YekanBakhFaNum-ExtraBold-Bpc9NfRg.woff2",
+      "assets/YekanBakhFaNum-ExtraBlack-BTOBguxV.woff",
+      "assets/YekanBakhFaNum-ExtraBlack-DcpvuTPn.woff2"
+    ]
+  }
+}

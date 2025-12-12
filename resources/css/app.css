@@ -1,0 +1,64 @@
+@import "../fonts/font.css";
+
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+}
+
+html, body {
+    overflow-x: hidden !important;
+}
+
+/* جلوگیری از تغییر عرض وقتی منو باز میشه */
+.drawer-content {
+    overflow-x: hidden !important;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+
+/* دو خط - fallback بدون پلاگین Tailwind */
+/* تضمین دو خط + شکستن کلمات خیلی بلند */
+.clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+
+    /* رفتار شکستن و بسته بندی */
+    white-space: normal;        /* اجازه میده متن بره به خط بعد */
+    word-break: break-word;     /* شکست کلمات بلند */
+    overflow-wrap: break-word;  /* fallback */
+    hyphens: auto;
+}
+
+/* اگر رشته‌های بدون فاصله خیلی شدید داشتی، از break-all استفاده کن */
+/* .clamp-2 { word-break: break-all; } */
+
+
+
+/* افکت تصویر محو هنگام hover */
+.img-zoom {
+    transition: transform .5s ease, opacity .3s ease;
+}
+.card:hover .img-zoom {
+    transform: scale(1.05);
+    opacity: 0.95;
+}
